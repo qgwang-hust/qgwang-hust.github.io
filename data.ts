@@ -57,7 +57,7 @@ export const PUBLICATIONS: Publication[] = [
     venue: "FCS",
     year: 2026,
     tags: ["CCF-B"],
-    url: "#",
+    url: "https://journal.hep.com.cn/fcs/EN/10.1007/s11704-026-61335-w",
     selected: false
   },
   {
@@ -93,7 +93,7 @@ export const PUBLICATIONS: Publication[] = [
     venue: "DAC",
     year: 2026,
     tags: ["CCF-A"],
-    url: "#",
+    url: "https://doi.org/10.1145/3770743.3804337",
     selected: true
   },
   {
@@ -102,7 +102,7 @@ export const PUBLICATIONS: Publication[] = [
     venue: "DAC",
     year: 2026,
     tags: ["CCF-A"],
-    url: "#",
+    url: "https://doi.org/10.1145/3770743.3804377",
     selected: true
   },
   {
@@ -111,7 +111,7 @@ export const PUBLICATIONS: Publication[] = [
     venue: "DAC",
     year: 2026,
     tags: ["CCF-A"],
-    url: "#",
+    url: "https://doi.org/10.1145/3770743.3804105",
     selected: false
   },
   {
