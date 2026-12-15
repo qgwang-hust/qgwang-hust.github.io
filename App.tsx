@@ -4,10 +4,16 @@ import Sidebar from './components/Sidebar';
 import Section from './components/Section';
 import { PROFILE, NEWS, PUBLICATIONS, EDUCATIONS, AWARDS } from './data';
 
+const RECENT_NEWS_LIMIT = 4;
+
 const App: React.FC = () => {
+  const [showAllNews, setShowAllNews] = useState(false);
   const [showFullList, setShowFullList] = useState(false);
   const [activeSection, setActiveSection] = useState('about');
   
+  // NEWS is maintained in reverse chronological order.
+  const displayedNews = showAllNews ? NEWS : NEWS.slice(0, RECENT_NEWS_LIMIT);
+
   const displayedPublications = showFullList 
     ? PUBLICATIONS 
     : PUBLICATIONS.filter(p => p.selected);
@@ -114,8 +120,8 @@ const App: React.FC = () => {
 
             {/* News Section */}
             <Section id="news" title="Recent News">
-              <div className="space-y-6">
-                {NEWS.map((item, idx) => (
+              <div id="recent-news-list" className="space-y-6">
+                {displayedNews.map((item, idx) => (
                   <div key={idx} className="flex gap-6 items-start group">
                     <span className="text-sm font-bold text-slate-400 w-24 flex-shrink-0 pt-0.5 group-hover:text-indigo-500 transition-colors">
                       {item.date}
@@ -124,6 +130,18 @@ const App: React.FC = () => {
                   </div>
                 ))}
               </div>
+              {NEWS.length > RECENT_NEWS_LIMIT && (
+                <button
+                  type="button"
+                  aria-expanded={showAllNews}
+                  aria-controls="recent-news-list"
+                  onClick={() => setShowAllNews(expanded => !expanded)}
+                  className="mt-5 inline-flex min-h-11 items-center rounded-md px-2.5 text-sm font-semibold text-indigo-700 hover:bg-indigo-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
+                >
+                  {showAllNews ? 'Show less' : 'Show older news'}
+                  <span aria-hidden="true" className="ml-1.5">{showAllNews ? '▴' : '▾'}</span>
+                </button>
+              )}
             </Section>
 
             {/* Publications Section */}
