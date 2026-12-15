@@ -26,11 +26,11 @@ export const NEWS: NewsItem[] = [
 export const PUBLICATIONS: Publication[] = [
   {
     title: "An In-Storage Approximate Nearest Neighbor Search Accelerator with Product Quantization",
-    authors: "Jingrui Yuan, Qinggang Wang*, Shunsun Lv, Xiaofei Liao, Hai Jin, Jingling Xue",
+    authors: "Jingrui Yuan, Qinggang Wang*, Jianhui Yue, Xiaofei Liao, Shunsen Lv, Hai Jin, Jingling Xue",
     venue: "ACM TACO",
     year: 2026,
     tags: ["CCF-A"],
-    url: "#",
+    url: "https://doi.org/10.1145/3873155",
     selected: true
   },
   {
@@ -156,7 +156,7 @@ export const PUBLICATIONS: Publication[] = [
     venue: "HPEC",
     year: 2025,
     tags: ["IEEE/MIT/Amazon GraphChallenge"],
-    url: "https://doi.org/10.1109/HPCA61900.2025.00073",
+    url: "https://doi.org/10.1109/HPEC67600.2025.11196263",
     selected: false
   },
   {
