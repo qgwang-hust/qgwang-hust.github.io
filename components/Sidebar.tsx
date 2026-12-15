@@ -7,8 +7,8 @@ const Sidebar: React.FC = () => {
   return (
     <aside className="w-full lg:w-80 flex-shrink-0 lg:sticky lg:top-24 lg:h-[calc(100vh-8rem)]">
       <div className="flex flex-col items-center lg:items-start space-y-6">
-        {/* Profile Image - Adjusted for portrait orientation (3:4 aspect ratio) */}
-        <div className="w-48 h-64 lg:w-64 lg:h-80 rounded-xl bg-gray-100 overflow-hidden shadow-md border border-slate-200">
+        {/* Profile image: retain the portrait crop at each breakpoint */}
+        <div className="w-36 h-48 lg:w-48 lg:h-60 rounded-xl bg-gray-100 overflow-hidden shadow-md border border-slate-200">
           <img 
             src={meImg} 
             alt={PROFILE.name} 
