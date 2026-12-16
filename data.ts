@@ -80,7 +80,7 @@ export const PUBLICATIONS: Publication[] = [
   },
   {
     title: "Hardware-Accelerated Streaming Graph Processing with Fast Refinement",
-    authors: "Jingrui Yuan, Qinggang Wang*, Haoran Zhu, Xiaofei Liao",
+    authors: "Jingrui Yuan, Qinggang Wang*, Haoran Zhu, Jin Zhao, Xiaofei Liao",
     venue: "APPT",
     year: 2026,
     tags: ["CCF-C"],
@@ -133,7 +133,7 @@ export const PUBLICATIONS: Publication[] = [
     selected: true
   },
   {
-    title: "Accelerating Out-of-Core Random Walk Processing Via Locality-Aware Algorithm-Hardware Co-Design",
+    title: "Accelerating Out-of-Core Graph Random Walk Processing via Locality-Aware Algorithm-Hardware Co-Design",
     authors: "Huanghai Liu, Qinggang Wang*, Huize Li, Long Zheng, Liwei Si, Xu Zhao, Xiaofei Liao, Hai Jin, Jingling Xue",
     venue: "ACM TACO",
     year: 2025,
@@ -260,7 +260,7 @@ export const PUBLICATIONS: Publication[] = [
   },
   {
     title: "ReaDy: A ReRAM-based Processing-In-Memory Accelerator for Dynamic Graph Convolution Networks",
-    authors: "YYu Huang, Long Zheng, Pengcheng Yao, Qinggang Wang, Haifeng Liu, Xiaofei Liao, Hai Jin, Jingling Xue",
+    authors: "Yu Huang, Long Zheng, Pengcheng Yao, Qinggang Wang, Haifeng Liu, Xiaofei Liao, Hai Jin, Jingling Xue",
     venue: "IEEE TCAD",
     year: 2022,
     tags: ["CCF-A"],
